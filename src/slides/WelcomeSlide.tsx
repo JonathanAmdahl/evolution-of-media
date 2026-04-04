@@ -184,9 +184,9 @@ export default function WelcomeSlide({ isActive }: SlideProps) {
 
         {/* Decorative divider lines */}
         <div className="flex items-center gap-4 mb-6 w-full max-w-md">
-          <div ref={lineLeftRef} className="flex-1 h-px bg-gradient-to-l from-amber-500/40 to-transparent" style={{ transformOrigin: 'right', scaleX: 0 }} />
+          <div ref={lineLeftRef} className="flex-1 h-px bg-gradient-to-l from-amber-500/40 to-transparent" style={{ transformOrigin: 'right', transform: 'scaleX(0)' }} />
           <div className="w-1.5 h-1.5 rounded-full bg-amber-500/50" />
-          <div ref={lineRightRef} className="flex-1 h-px bg-gradient-to-r from-amber-500/40 to-transparent" style={{ transformOrigin: 'left', scaleX: 0 }} />
+          <div ref={lineRightRef} className="flex-1 h-px bg-gradient-to-r from-amber-500/40 to-transparent" style={{ transformOrigin: 'left', transform: 'scaleX(0)' }} />
         </div>
 
         {/* Subtitle */}
