@@ -1,0 +1,23 @@
+src/slides/WelcomeSlide.tsx
+  2fa044c54a54c712 187,189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "dd68f61773355cb3cc23dee9cade207629dd3a14",
+  "prompts": {
+    "2fa044c54a54c712": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d465b14e-fad8-4d80-a1c5-f10c49122343",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Jonathan Amdahl",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    }
+  }
+}
