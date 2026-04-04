@@ -1,0 +1,6 @@
+export const TOTAL_SLIDES = 15
+export const AUTOPLAY_INTERVAL = 9000
+export const AUTOPLAY_RESUME_DELAY = 15000
+export const REWIND_SLIDE_DURATION = 0.15
+export const REWIND_TOTAL_DURATION = 3.5
+export const SCROLL_DEBOUNCE = 800

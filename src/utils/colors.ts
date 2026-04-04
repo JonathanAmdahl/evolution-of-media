@@ -1,0 +1,17 @@
+export const ERA_COLORS = {
+  ancient: { bg: '#1a0f00', accent: '#d4a056' },
+  renaissance: { bg: '#0d0d0d', accent: '#c9a96e' },
+  earlyPhoto: { bg: '#0a0a0a', accent: '#8b8b8b' },
+  film: { bg: '#0f0f0f', accent: '#c4a35a' },
+  color: { bg: '#0d1117', accent: '#e8c547' },
+  polaroid: { bg: '#f5f0e8', accent: '#2d5a27' },
+  television: { bg: '#0a0a0a', accent: '#39ff14' },
+  cinema3d: { bg: '#0a0a14', accent: '#ff0040' },
+  digital: { bg: '#0d1117', accent: '#58a6ff' },
+  phone: { bg: '#111111', accent: '#ff6b35' },
+  hd: { bg: '#050505', accent: '#ffffff' },
+  vr: { bg: '#0a0014', accent: '#8b5cf6' },
+  volumetric: { bg: '#000810', accent: '#00d4ff' },
+  welcome: { bg: '#000000', accent: '#ff8c00' },
+  closing: { bg: '#000000', accent: '#ffd700' },
+} as const
